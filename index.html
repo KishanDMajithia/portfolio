@@ -350,6 +350,7 @@ body{overflow-x:clip}
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .why .col{background:var(--ink2);border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:14px}
 .why .col h3{font-size:24px}
+.why{grid-template-columns:1.25fr 1fr 1fr;align-items:start}.why .col .sub2{margin-top:10px;padding-top:24px;border-top:1px solid var(--line)}.why .ask{margin-top:0}.why .ask div{grid-template-columns:86px 1fr;gap:12px;padding:11px 0}.why .ask dd{font-size:15px;color:#d3cfc5}.why .btnrow{margin-top:4px}
 .why .col ul{list-style:none;display:grid;gap:12px}
 .why .col li{padding-left:20px;position:relative;color:#d3cfc5;font-size:15.5px;line-height:1.5}
 .why .col li:before{content:'';position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
@@ -386,10 +387,10 @@ body{overflow-x:clip}
     <div class="badges"><span class="badge go">Immediate joiner</span><span class="badge">B.Tech (Honours) · CGPA 8.72</span></div>
     <h1>I learned to read signals. Now I read <em>business data.</em></h1>
     <p class="one">I am Kishan, an electronics engineer who moved into data and business analytics. I like finding what a pile of numbers is really saying, and turning slow manual work into something that runs by itself. Right now I am an SAP Intern on CIDCO's S/4HANA migration.</p>
-    <p class="skillsline">SQL · Power BI &amp; DAX · Python · Excel · Machine learning · Business requirements · Automation</p>
+    <p class="skillsline">SQL · Power BI &amp; Tableau · Python · Excel · Machine learning · Business requirements · Automation</p>
     <ul class="hlrow">
       <li><b>Student researcher</b><span>University at Buffalo and TKM College of Engineering collaboration</span></li>
-      <li><b>International team member</b><span>IEEE YESIST12, WePower Track committee</span></li>
+      <li><b>International team member</b><span>IEEE YESIST12 2023, WePower Track committee</span></li>
       <li><b>Co-author, paper at CSITSS 2026</b><span>Neuromorphic neuron circuits, international conference</span></li>
     </ul>
     <div class="row">
@@ -410,10 +411,10 @@ body{overflow-x:clip}
         <h2 class="lead">From a wave on a scope to a <em>bar on a dashboard.</em></h2>
         <div class="steps" id="steps">
           <div class="step on"><span class="label yr">Electronics · 2022 to 2026</span><h3>B.Tech Honours, CGPA 8.72</h3><p>Electronics and Communication at TKM College of Engineering, with a minor in Computer Science. Before that, 93.6% in Class 12 and a state-level Maths Olympiad gold. I learned to cut noise and find what is real.</p></div>
-          <div class="step"><span class="label yr">Leading people</span><h3>IEEE: committee member, then Chair</h3><p>I joined the organising team of IEEE YESIST12 WePower Track, an international innovation competition. Later I was chosen by interview as SPS Chair, led 50+ members, and served on the core team of SIGNAL 4.0 (300+ attendees, 20% up on the year before).</p></div>
-          <div class="step"><span class="label yr">Research</span><h3>A paper on brain-like circuits</h3><p>I designed voltage-mode neuron circuits that fire like a brain cell and simulated them in LTspice. My guide presented the paper at CSITSS 2026, an international conference at RV College of Engineering, Bengaluru, because I was away on my internship. I also worked as a student researcher in the University at Buffalo and TKM collaboration.</p></div>
-          <div class="step"><span class="label yr">Code and ML</span><h3>Added Python and machine learning</h3><p>In my ML internship I compared 7 models on crop data. The best one reached 96.87% accuracy. That is where I learned to test a model before trusting it.</p></div>
-          <div class="step"><span class="label yr">Self-driven</span><h3>Taught myself the analyst toolkit</h3><p>SQL, Power BI, DAX, Excel, Streamlit. Three projects and a growing set of certificates (Deloitte, SAP, NPTEL, Forage), built on evenings and weekends.</p></div>
+          <div class="step"><span class="label yr">Leading people</span><h3>IEEE: committee member, then Chair</h3><p>I joined the organising team of IEEE YESIST12 2023 WePower Track, an international innovation competition. Later I was appointed as the SPS Chair of IEEE TKMCE SB, where I led 50+ members, and served on the core team of SIGNAL 4.0 (300+ attendees, 20% up on the year before).</p></div>
+          <div class="step"><span class="label yr">Research</span><h3>A paper on brain-like circuits</h3><p>I designed voltage-mode and current-mode neuron circuits that fire like a brain cell and simulated them in LTspice and Cadence Virtuoso. My paper was presented at CSITSS 2026, an international conference at RV College of Engineering, Bengaluru. I also worked as a student researcher in the University at Buffalo and TKM collaboration.</p></div>
+          <div class="step"><span class="label yr">Code and ML</span><h3>Added Python and machine learning</h3><p>In my ML internship I compared 7 models on crop yield data. Random forest, a popular choice for prediction, scored 78.89%. XGBoost scored 78.90%. It was a small gap, but it showed me that no model is best everywhere. How well a model works depends on the data it is given. That is where I learned to test a model before trusting it.</p></div>
+          <div class="step"><span class="label yr">Self-driven</span><h3>Taught myself the analyst toolkit</h3><p>SQL, Power BI, Python, Excel, Streamlit. Three projects and a growing set of certificates (Deloitte, SAP, NPTEL, Forage).</p></div>
           <div class="step"><span class="label yr">Aug 2026 · today</span><h3>First role: SAP Intern on CIDCO's migration</h3><p>I turn what the business team says into clear documents, and automate the slow parts. Same habit as before: find the pattern, explain it plainly.</p></div>
         </div>
         <div class="prog" id="prog"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -469,11 +470,10 @@ body{overflow-x:clip}
       <div class="console" id="console" aria-label="Simplified replay of the flowchart workflow"></div>
     </div>
     <div class="tasks reveal">
-      <div class="task" tabindex="0"><h4>Writing a module from zero <i>01</i></h4><p>Design Document, blueprint (BBP) and DIM for the Legal Tracking System, from stakeholder meetings to finished documents.</p></div>
+      <div class="task" tabindex="0"><h4>Writing a module from zero <i>01</i></h4><p>Design Document, Business Blueprint (BBP), Developer Instruction Manual (DIM) for the Legal Tracking System, from stakeholder meetings to finished documents.</p></div>
       <div class="task" tabindex="0"><h4>A workflow that spots and fixes errors <i>02</i></h4><p>I built a workflow that reads each flowchart, compares it with the written use case, spots the errors and corrects them. It found 23 documents with broken TO-BE flows and cut review time from about 6 hours to 10 minutes. That automation saved the team hours of manual checking.</p></div>
       <div class="task" tabindex="0"><h4>Testing a citizen portal automatically <i>03</i></h4><p>A script walks every scheme and service form, takes screenshots, and builds the test document plus an Excel field list with data types.</p></div>
       <div class="task" tabindex="0"><h4>Filling 56 documents with AI help <i>04</i></h4><p>Table data across 56 business-process documents was filled through an AI-assisted workflow. I checked every output.</p></div>
-      <div class="task" tabindex="0"><h4>Learning on purpose <i>05</i></h4><p>SAP finance (FICO), plus Tableau, Power Query and statistics to go deeper on the analyst side.</p></div>
     </div>
   </div>
 </div></section>
@@ -512,62 +512,44 @@ body{overflow-x:clip}
         <li><b>I check my own numbers.</b> My engineering training taught me to trust a result only after I test it.</li>
         <li><b>I work well with business and technical teams.</b> At CIDCO I turn what the business team says into clear documents.</li>
         <li><b>I remove repeat work.</b> I built a workflow that spots errors and corrects them, which saved time.</li>
-        <li><b>I lead and I finish.</b> I was Chair of an IEEE chapter with 50+ members.</li>
-        <li><b>I can start now.</b> Immediate joiner, flexible on work type and location.</li>
+      </ul>
+      <h3 class="sub2">How I prove myself</h3>
+      <ul>
+        <li><b>Three real analytics projects</b> on hospital revenue, shopper offers and store performance, each starting from a business question.</li>
+        <li><b>Live work now:</b> SAP Intern on CIDCO's ECC to S/4HANA migration.</li>
+        <li><b>Research:</b> co-author of a paper at an international conference, CSITSS 2026.</li>
+        <li><b>Led a team:</b> Chair of an IEEE chapter with 50+ members. SIGNAL 4.0 drew 300+ people, 20% more than the year before.</li>
       </ul>
     </div>
     <div class="col">
       <h3>My skill set</h3>
       <div class="whyk">
         <div><span>Analysis</span><p><i>SQL</i><i>Python</i><i>Pandas</i><i>Excel</i></p></div>
-        <div><span>Dashboards and reports</span><p><i>Power BI</i><i>DAX</i><i>Streamlit</i><i>Plotly</i></p></div>
+        <div><span>Dashboards and reports</span><p><i>Power BI</i><i>Tableau</i><i>Streamlit</i><i>Plotly</i></p></div>
         <div><span>Machine learning</span><p><i>Model comparison</i><i>Python</i></p></div>
         <div><span>Business and SAP</span><p><i>Business requirements</i><i>Process documents</i><i>SAP S/4HANA migration</i></p></div>
         <div><span>Automation</span><p><i>Error-checking workflows</i><i>Apps Script</i></p></div>
       </div>
     </div>
-    <div class="col">
-      <h3>How I prove myself</h3>
-      <ul>
-        <li><b>Three real analytics projects</b> on hospital revenue, shopper offers and store performance, each starting from a business question.</li>
-        <li><b>Live work now:</b> SAP Intern on CIDCO's ECC to S/4HANA migration.</li>
-        <li><b>Research:</b> co-author of a paper at an international conference, CSITSS 2026.</li>
-        <li><b>Learning that keeps going:</b> new certificates in data analytics, credit analysis and GenAI.</li>
-        <li><b>First weeks with you:</b> learn your data and reports, pick one slow repeat task and automate it, and share one clear written finding.</li>
-      </ul>
+    <div class="col" id="hire">
+      <h3>The deal</h3>
+      <dl class="ask">
+        <div><dt>Looking for</dt><dd>Data, Business or BI Analyst roles.</dd></div>
+        <div><dt>Start</dt><dd>Immediate joiner.</dd></div>
+        <div><dt>Where</dt><dd>Any city in India. Ready to relocate.</dd></div>
+        <div><dt>Work type</dt><dd>Full time. Office, hybrid or remote.</dd></div>
+      </dl>
+      <div class="btnrow">
+        <a class="btn" href="mailto:kishan13majithia@gmail.com?subject=Hello%20Kishan">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/kishandmajithia" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/KishanDMajithia" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="emailtxt">kishan13majithia@gmail.com</p>
     </div>
   </div>
   <div class="whyfit reveal">
     <p>If you need an analyst who asks the right question, checks the result and lets the work run on its own, I am the person to talk to.</p>
     <div class="btnrow" style="margin:0"><a class="btn" href="#hire">Contact me</a><a class="btn ghost" href="#work">See my projects</a></div>
-  </div>
-</div></section>
-
-<!-- FINAL DEAL -->
-<section class="pad rule" id="hire" style="background:var(--ink2)"><div class="wrap final">
-  <div class="reveal">
-    <p class="label acc">The deal</p>
-    <h2 style="margin-top:12px">Give me the data. I will bring the <em>answer.</em></h2>
-    <dl class="ask">
-      <div><dt>Looking for</dt><dd>Data Analyst, Business Analyst, BI Analyst. Open to product and finance analytics.</dd></div>
-      <div><dt>Where</dt><dd>Flexible. Open to any location in India and ready to relocate. Preferred: Hyderabad, Mumbai, Bangalore, Kochi.</dd></div>
-      <div><dt>Start</dt><dd>Immediate joiner.</dd></div>
-      <div><dt>Work type</dt><dd>Full time. Flexible: office, hybrid or remote, I can adjust.</dd></div>
-    </dl>
-  </div>
-  <div class="promise reveal">
-    <p class="label" style="margin-bottom:20px">What you can count on</p>
-    <ol>
-      <li><b>I start from the question</b><span>Every project above opens with a business question, not a chart.</span></li>
-      <li><b>I check my own numbers</b><span>Validation and review built in, so you can trust the result.</span></li>
-      <li><b>I remove repeat work</b><span>If I do a task twice, I try to make it run on its own.</span></li>
-    </ol>
-    <div class="btnrow">
-      <a class="btn" href="mailto:kishan13majithia@gmail.com?subject=Hello%20Kishan">Email me</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/kishandmajithia" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/KishanDMajithia" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <p class="emailtxt">kishan13majithia@gmail.com</p>
   </div>
 </div></section>
 
@@ -729,21 +711,21 @@ var P=[
   q:'Does the revenue a hospital reports match the care it actually delivered?',
   tabs:{
    'Results':{p:['Only 23.0% of appointments were completed. Yet 154 of 200 encounters (77%) had treatments and bills attached to appointments that were Scheduled, Cancelled or No-show.','Of Rs 5,51,249.85 in raw billing, Rs 1,24,100.46 held up as valid. The other Rs 4,27,149.39 did not.','No broken links, no patient, cost or date mismatches. The risk was hidden in appointment status, not in the data structure.']},
-   'How I did it':{l:['Loaded five linked tables (patients, doctors, appointments, treatments, billing) into MySQL with keys, typed dates and controlled status fields.','Wrote 15 SQL analyses using joins, CTEs, window functions and conditional aggregation.','Defined one rule: an encounter is valid only with a completed appointment, a treatment and a bill whose patient, date and amounts match.','Built a Python audit pipeline and a three-page Streamlit dashboard with 20+ KPIs and filters by date, branch, specialisation and doctor.']},
+   'How I did it':{l:['Loaded five linked tables (patients, doctors, appointments, treatments, billing) into MySQL with keys, typed dates and controlled status fields.','Wrote SQL analyses using joins and aggregate functions.','Defined one rule: an encounter is valid only with a completed appointment, a treatment and a bill whose patient, date and amounts match.','Built a Python audit pipeline and a three-page Streamlit dashboard with 20+ KPIs and filters by date, branch, specialisation and doctor.']},
    'What is unique':{p:['Most dashboards simply add up the billing table. This one shows raw and valid numbers side by side, so the gap is the story.','It also keeps a record-level exception queue, so someone can open each failed case and fix it, and a written KPI dictionary so every number has one definition.']},
    'Industry impact':{p:['Any business that bills for a service can over-report revenue when bills are not tied to a finished service: hospitals, clinics, telecom, logistics, field services.','Catching this before a board or audit pack saves rework, protects trust in the numbers and points operations at the real leak: no-shows and cancellations.']},
    'For your team':{l:['Validity rules and data checks before a dashboard goes live.','Reconciling two systems that should agree, and explaining the gap in plain words.','Dashboards that non-technical people can filter on their own.','Clear KPI definitions, written down once.']}
   },
   links:[['Open the live dashboard','https://hospital-operations-analytics-jbvgzdzk4kkw4sfzkl9pc3.streamlit.app/'],['Code on GitHub','https://github.com/KishanDMajithia/hospital-operations-analytics']],
   viz:'hospital'},
- {no:'02',title:'Which offers actually bring shoppers <em>back?</em>',tools:['MySQL','SQL','Python','Power BI','DAX'],
+ {no:'02',title:'Which offers actually bring shoppers <em>back?</em>',tools:['MySQL','SQL','Python'],
   q:'Which offers, and which customers, are worth the next campaign?',
   tabs:{
    'Results':{p:['A clear order of which offers and customer groups to push first, down to coupon and category level.','Instead of one long list of redemptions, the business gets a ranked shortlist for the next campaign.']},
-   'How I did it':{l:['Cleaned and modelled tens of thousands of offer records in MySQL.','Used SQL and Python to rank offers by how likely they are to be redeemed.','Built a five-page Power BI dashboard with DAX measures for campaign and customer-level views.']},
+   'How I did it':{l:['Cleaned and modelled tens of thousands of offer records in MySQL.','Used SQL and Python to rank offers by how likely they are to be redeemed.','Summarised the results into campaign-level and customer-level views a marketing team can read.']},
    'What is unique':{p:['Most offer reports count what was redeemed. This one ranks offers by how likely they are to work, so the next campaign starts with the best bets.','Every ranking can be traced back to coupon and category, so a marketing team can act on it.']},
    'Industry impact':{p:['Retail and consumer brands spend heavily on coupons and discounts. Knowing which ones really bring buyers back saves budget and lifts return on each campaign.','The same method fits banks, telecom and food delivery: any place where offers are given and redemption is tracked.']},
-   'For your team':{l:['Campaign and promotion analytics in SQL and Power BI.','Ranking and prioritising, so teams know where to spend first.','DAX measures and clean, readable dashboards for business users.']}
+   'For your team':{l:['Campaign and promotion analytics in SQL and Python.','Ranking and prioritising, so teams know where to spend first.','Clear campaign and customer summaries that a marketing team can read.']}
   },
   links:[['More on my GitHub','https://github.com/KishanDMajithia']],viz:'offers'},
  {no:'03',title:'Why does a store <em>lose its shoppers?</em>',tools:['Python','Pandas','Plotly','Excel','Google Cloud Run','Apps Script'],
@@ -800,7 +782,7 @@ function offersViz(v){
          ['Tier 3','Middle','Test and tune. A change in category, timing or audience could move them up.',58],
          ['Tier 4','Weak','Cut back. Low odds of redemption, keep only where there is a clear reason.',41],
          ['Tier 5','Least likely','Stop or rethink. These offers cost budget and rarely bring a shopper back.',26]];
-  v.innerHTML='<div class="banner"><img src="img/shop-phone.jpg" alt="A shopkeeper smiling at his phone inside a busy shop"><span>Offers get redeemed at a till, on a phone. Real shoppers sit behind every row.</span></div><h4>Offer ranking · click a tier</h4><div class="ladder" id="lad">'+T.map(function(t,i){return '<button data-i="'+i+'" class="'+(i?'':'on')+'"><span class="rk">'+t[0]+'</span><span class="bar"><i data-w="'+t[3]+'"></i></span></button>'}).join('')+'</div><div class="tier" id="tierbox"></div><p class="hint">Illustration of the ranking idea. The shape is not real campaign data.</p>';
+  v.innerHTML='<div class="banner"><img src="img/shop-phone.jpg" alt="A shopkeeper smiling at his phone inside a busy shop"><span>Offers get redeemed at a till, on a phone. Real shoppers sit behind every row.</span></div><div class="ladder" id="lad">'+T.map(function(t,i){return '<button data-i="'+i+'" class="'+(i?'':'on')+'"><span class="rk">'+t[0]+'</span><span class="bar"><i data-w="'+t[3]+'"></i></span></button>'}).join('')+'</div><div class="tier" id="tierbox"></div><p class="hint">Illustration of the ranking idea. The shape is not real campaign data.</p>';
   var box=$('#tierbox',v);
   function show(i){box.innerHTML='<b>'+T[i][0]+' · '+T[i][1]+'</b><br>'+T[i][2];$$('#lad button',v).forEach(function(b,k){b.classList.toggle('on',k===i)})}
   $$('#lad button',v).forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)});b.addEventListener('mouseenter',function(){show(+b.dataset.i)})});
@@ -810,7 +792,7 @@ function offersViz(v){
 
 function trayaViz(v){
   var imgs=[['img/outlet-opportunity-matrix.png','Outlet opportunity matrix','Opportunity matrix'],['img/conversion-funnel.png','Conversion funnel','Funnel'],['img/weekly-performance-flash.png','Weekly performance flash email','Weekly email']];
-  var C=[['Scale','var(--sig)','Strong relevance, healthy execution and room to grow. Put more effort here.'],['Protect','#7C9CFF','Performing well now. Keep what works and do not disturb it.'],['Fix','var(--accent)','A good opportunity held back by execution or stock. A clear gap to close.'],['Deprioritize','var(--bad)','Structurally weak. Do not spend scarce effort here.']];
+  var C=[['Scale','var(--sig)','Doing well and can grow, so add more effort.','a store with good sales and good stock, so give it more promoters.'],['Protect','#7C9CFF','Doing well now, so keep what works and do not disturb it.','a store with steady sales and a settled team, so leave its routine as it is.'],['Fix','var(--accent)','A good chance, but something is holding it back, so close the gap.','a busy store that keeps running out of stock, so fix the stock first.'],['Deprioritize','var(--bad)','Weak, and unlikely to improve soon, so do not spend scarce effort here.','a store in a quiet spot where few shoppers walk in, so spend your time on other stores first.']];
   var layout=[0,0,1,0,2,1,0,3,1,0,1,2, 0,1,0,3,0,2,1,0,0,1,3,0, 2,0,1,1,0,3,0,0,1,2,0,3, 0,1,2,0,1,2,0,0,1,0,2,0, 3,1,0,0,2,1,0,1,0,2,1,0];
   v.innerHTML='<div class="banner"><img src="img/store-owner.jpg" alt="A store owner sitting in his shop among shelves of goods"><span>Every store has a person behind the numbers.</span></div><h4>What I built · click to enlarge</h4><div class="seg" id="tseg">'+imgs.map(function(m,i){return '<button class="'+(i?'':'on')+'" data-i="'+i+'">'+m[2]+'</button>'}).join('')+'</div><img class="shot" id="tshot" src="'+imgs[0][0]+'" alt="'+imgs[0][1]+'">'+
    '<h4 style="margin-top:26px">60 stores, four actions</h4><div class="grid60" id="g60"></div><div class="legend" id="leg">'+C.map(function(c,i){return '<button data-i="'+i+'"><b style="background:'+c[1]+'"></b>'+c[0]+'</button>'}).join('')+'</div><div class="tier" id="ctext">Showing all 60 stores. Click a store dot or an action to see what it means. Click it again to see everything.</div><p class="hint">Sample layout on synthetic data. Not real store results.</p>';
@@ -826,7 +808,7 @@ function trayaViz(v){
   }
   function pick(c,pre){
     if(sel===c&&!pre){showAll();return}
-    sel=c;ct.innerHTML='<b>'+(pre||'')+C[c][0]+'</b><br>'+C[c][2];
+    sel=c;ct.innerHTML='<b>'+(pre||'')+C[c][0]+'</b><br>'+C[c][2]+'<br>Example: '+C[c][3];
     $$('#leg button',v).forEach(function(b,k){b.classList.toggle('on',k===c)});
     g.classList.add('dim');$$('i',g).forEach(function(d){d.classList.toggle('hl',+d.dataset.c===c)});
   }
@@ -873,13 +855,13 @@ var IC={
 };
 var S=[
  {k:'Python',i:'code',at:'Automation and pipelines',l:['Built a workflow that spots errors in blueprint flowcharts and corrects them. It reads each flowchart, checks it against the written use case, and fixes what is broken.','Portal testing: opens every service form, takes screenshots, builds the test document.','Audit pipeline for the hospital project and the weekly store report.'],r:[['6 h → 10 min','review time saved'],['23','flowcharts found and corrected']]},
- {k:'SQL',i:'db',at:'Hospital and offer projects',l:['15 analyses on a five-table hospital model: joins, CTEs, window functions.','Cleaned and modelled offer records before ranking them.','Thinks in linked tables, which also shaped the portal test plan: scheme → service → fields.'],r:[['15','SQL analyses'],['5','linked tables']]},
- {k:'Power BI & DAX',i:'bars',at:'Offer intelligence project',l:['Five-page dashboard with DAX measures.','Campaign and customer-level views a marketing team can act on.','Built to be read by non-technical people.'],r:[['5','dashboard pages']]},
+ {k:'SQL',i:'db',at:'Hospital and offer projects',l:['Joins, aggregate functions, basic concepts.','Cleaned and modelled offer records before ranking them.','Thinks in linked tables, which also shaped the portal test plan: scheme → service → fields.'],r:[['5','linked tables']]},
+ {k:'Power BI & Tableau',i:'bars',at:'Offer project and learning',l:['Learning to build dashboards in Power BI and Tableau.','Offer project: campaign and customer-level views a marketing team can read.','Aim: views that non-technical people can read.'],r:[]},
  {k:'Excel',i:'table',at:'Field inventory and checks',l:['One clean sheet of every portal field: scheme, service, field name, data type.','Filterable, so the team can see what is missing.'],r:[['1','sheet for the whole portal']]},
- {k:'Data validation',i:'check',at:'Hospital data quality',l:['One written rule for a valid encounter, then rule-level checks on every record.','Exception queue so each failed case can be investigated.','Found 154 of 200 encounters tied to non-completed appointments.'],r:[['154 / 200','encounters flagged']]},
- {k:'Business requirements',i:'flow',at:'CIDCO blueprints',l:['Turn stakeholder meetings into blueprint (BBP) documents, mapping how a process works today and after the move.','Wrote the Design Document, BBP and DIM for the Legal Tracking System from scratch.'],r:[['3','documents for a new module']]},
+ {k:'Data validation',i:'check',at:'Hospital data quality',l:['One written rule for a valid encounter, then rule-level checks on every record.','Exception queue so each failed case can be investigated.','Found 154 of 200 encounters tied to non-completed appointments.','My checklist has 14 checks in 4 groups: keys are unique (5), links between tables exist (5), tables agree with each other (3), and one business rule: treatment only after a completed appointment (1).'],r:[['154 / 200','encounters flagged']]},
+ {k:'Business requirements',i:'flow',at:'CIDCO blueprints',l:['Turn stakeholder meetings into Business Blueprint (BBP) documents, mapping how a process works today and after the move.','Wrote the Design Document, Business Blueprint (BBP) and Developer Instruction Manual (DIM) for the Legal Tracking System from scratch.'],r:[['3','documents for a new module']]},
  {k:'Stakeholder communication',i:'chat',at:'CIDCO and IEEE SPS',l:['Ask the questions, gather the needs, write them down clearly.','Led a 50-member chapter and ran SIGNAL 4.0 for 300+ people.'],r:[['50+','members led'],['300+','event attendees']]},
- {k:'Machine learning',i:'nodes',at:'Minor, internship, NPTEL',l:['Minor in Computer Science with ML fundamentals.','ML internship: compared 7 models on crop data; best reached 96.87%.','NPTEL Introduction to Machine Learning, IIT Madras, Elite.'],r:[['96.87%','best model accuracy']]},
+ {k:'Machine learning',i:'nodes',at:'Minor, internship, NPTEL',l:['Minor in Computer Science with ML fundamentals.','ML internship: compared 7 models on crop yield data. Random forest scored 78.89%, XGBoost 78.90%. Lesson: how well a model works depends on the data.','NPTEL Introduction to Machine Learning, IIT Madras, Elite.'],r:[]},
  {k:'AI-assisted workflows',i:'spark',at:'Document filling',l:['Set up a workflow that filled table data across 56 business-process documents.','I checked every output before it went out.'],r:[['56','documents filled']]}
 ];
 var sg=$('#sgrid'),pop=$('#pop'),sw=$('#skillwrap'),openIdx=-1;
@@ -896,7 +878,7 @@ pop.addEventListener('mouseenter',hold);pop.addEventListener('mouseleave',functi
 pop.addEventListener('click',function(e){e.stopPropagation();closePop()});
 function openPop(i,tile){
   var s=S[i];openIdx=i;
-  pop.innerHTML=icon(s.i)+'<h3>'+s.k+'</h3><span class="label at">What I did · '+s.at+'</span><ul>'+s.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="res">'+s.r.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')+'</div><span class="hint">Move away or click this box to close</span>';
+  pop.innerHTML=icon(s.i)+'<h3>'+s.k+'</h3><span class="label at">What I did · '+s.at+'</span><ul>'+s.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+(s.r.length?'<div class="res">'+s.r.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')+'</div>':'')+'<span class="hint">Move away or click this box to close</span>';
   var tr=tile.getBoundingClientRect(),wr=sw.getBoundingClientRect(),pw=Math.min(380,wr.width);
   var left=tr.left-wr.left+tr.width/2-pw/2;left=clamp(left,0,wr.width-pw);
   var top=tr.top-wr.top+tr.height/2-110;top=Math.max(0,top);
@@ -914,11 +896,11 @@ var A=[
  {c:'acad',img:'img/btech-degree.jpg',port:1,y:'2022 to 2026',t:'B.Tech Honours · CGPA 8.72',s:'Electronics and Communication, TKM College of Engineering.',role:'Student, with a minor in Computer Science.',team:'Batch of Electronics and Communication students.',did:'Studied signals, circuits and MATLAB, then added a computer science and machine learning minor. This is where I moved from electronics to data.',res:'CGPA 8.72 with Honours. The image is my degree certificate from APJ Abdul Kalam Technological University: B.Tech (Honours) in Electronics and Communication, with a minor in Computer Science and Engineering (register number hidden).',n:60,me:12},
  {c:'res',img:'img/buffalo-tkm-collab.jpg',y:'University at Buffalo × TKM',t:'Student researcher · University at Buffalo and TKM collaboration',s:'A research collaboration between the University at Buffalo and TKM College of Engineering.',role:'Student researcher.',team:'Researchers from the University at Buffalo and TKM College of Engineering.',did:'Worked as a student researcher on a project run as a collaboration between the University at Buffalo and TKM College of Engineering, alongside my B.Tech.',res:'Research exposure with an international university.',n:6,me:0},
  {c:'res',img:'img/csitss-certificate.jpg',y:'CSITSS 2026',t:'Co-author · paper presented at CSITSS 2026, an international conference',s:'Voltage-Mode CMOS Leaky Integrate-and-Fire Neuron Circuits for Neuromorphic Systems. Presented by my guide on our behalf.',role:'Co-author. The paper comes from my B.Tech major project.',team:'Me and my project guide, Dr. Vishnu D, who presented it.',note:'I was on my internship at the time and could not attend in person, so my project guide, Dr. Vishnu D, presented the paper on our behalf. The conference issues its certificate to the presenting author, so it carries his name, and I am listed as co-author.',did:'Designed an op-amp based leaky integrator with a comparator that fires short, fixed-width spikes like a brain cell, and simulated it in LTspice. It showed good stability, repeatability and noise tolerance, and pointed out power and supply-voltage limits for large systems.',res:'Presented at the 10th International Conference on Computational Systems and Information Technology for Sustainable Solutions (CSITSS 2026), RV College of Engineering, Bengaluru.',n:2,me:0},
- {c:'lead',img:'img/sps-tkmce.jpg',y:'IEEE SPS',t:'Chair, Signal Processing Society chapter',s:'Chosen by interview. Led 50+ members for a year.',role:'Chairperson, IEEE SPS Student Branch chapter, TKMCE.',team:'50+ members, with a small team running each event.',did:'Planned the year of talks and workshops, split work across the team and managed a Rs 4 lakh budget. Ran the Voltcraft Workshop during Aurora, the flagship event of IEEE SB TKMCE.',res:'A full year of events, with SIGNAL 4.0 as the high point.',n:50,me:0},
+ {c:'lead',img:'img/sps-tkmce.jpg',y:'IEEE SPS',t:'Chair, Signal Processing Society chapter',s:'Appointed. Led 50+ members for a year.',role:'Chairperson, IEEE SPS Student Branch chapter, TKMCE.',team:'50+ members, with a small team running each event.',did:'Planned the year of talks and workshops, split work across the team and managed a Rs 4 lakh budget. Ran the Voltcraft Workshop during Aurora, the flagship event of IEEE SB TKMCE.',res:'A full year of events, with SIGNAL 4.0 as the high point.',n:50,me:0},
  {c:'lead',img:'img/signal-40-team.jpg',y:'SIGNAL 4.0',t:'Core team, SIGNAL 4.0',s:'Flagship event of the IEEE SPS Kerala Chapter, hosted at our college.',role:'Core team member and SPS chapter chair.',team:'The college team hosting the event with the IEEE SPS Kerala Section.',did:'Helped plan and run the event, and ran the STM32 hands-on workshop.',res:'300+ attendees, 20% more than the year before.',n:30,me:4},
- {c:'lead',img:'img/yesist-team.jpg',y:'IEEE YESIST12',t:'International team · WePower Track Committee',s:'International innovation and entrepreneurship competition.',role:'Committee member, WePower Track.',team:'The WePower Track organising committee.',did:'Worked on the track that promotes women engineers and practitioners in energy and power, within YESIST12, an international competition for solving real-world problems with sustainable ideas.',res:'Part of the team that shaped the WePower Track.',n:20,me:6},
+ {c:'lead',img:'img/yesist-team.jpg',y:'IEEE YESIST12 2023',t:'International team · WePower Track Committee',s:'International innovation and entrepreneurship competition.',role:'Committee member, WePower Track.',team:'The WePower Track organising committee.',did:'Worked on the track that promotes women engineers and practitioners in energy and power, within IEEE YESIST12 2023, an international competition for solving real-world problems with sustainable ideas.',res:'Part of the team that shaped the WePower Track.',n:20,me:6},
  {c:'lead',img:'img/aspire-25.jpg',y:'ASPIRE 2025 · Hestia',t:'ASPIRE and Hestia committees',s:'Travancore Hub Conclave, and a core role in the Hestia 2026 programme committee.',role:'Participant at ASPIRE 2025. Core member, Hestia 2026 programme committee. Volunteer, Hestia 2024.',team:'IEEE community from across the hub, and the Hestia programme team.',did:'Connected with the wider IEEE community at ASPIRE, and helped plan the Hestia 2026 programme. I also volunteered at Hestia 2024, the national techno-cultural fest at TKMCE, and received a certificate of recognition for coordination.',res:'Wider network and event planning experience beyond my own chapter.',n:16,me:3},
- {c:'res',img:'img/ieee-cis-internship.jpg',y:'Summer 2025',t:'ML internship · IEEE CIS Kerala Chapter',s:'Crop data, best model at 96.87% accuracy.',role:'ML intern, IEEE Computational Intelligence Society Kerala Chapter summer internship 2025.',team:'Interns and mentors of the IEEE CIS Kerala Chapter.',did:'Ran seven machine learning models on crop data, compared them fairly and picked the best one.',res:'Best model reached 96.87% accuracy.',n:8,me:3},
+ {c:'res',img:'img/ieee-cis-internship.jpg',y:'Summer 2025',t:'ML internship · IEEE CIS Kerala Chapter',s:'Compared 7 models on crop yield data. Scores were very close.',role:'ML intern, IEEE Computational Intelligence Society Kerala Chapter summer internship 2025.',team:'Interns and mentors of the IEEE CIS Kerala Chapter.',did:'Ran seven machine learning models on crop yield data and compared them fairly.',res:'Random forest scored 78.89% and XGBoost 78.90%. The small gap showed that how well a model works depends on the data it is given.',n:8,me:3},
  {c:'acad',img:'img/olympiad-medals.jpg',y:'School',t:'State-level Maths Olympiad gold · 93.6% in Class 12',s:'Runner-up in written and oral contests. School cricket team.',role:'Student, Bharatiya Vidya Bhavan.',team:'School team and classmates.',did:'Won gold at the state level of the International Maths Olympiad, placed as runner-up in written and oral contests, and played for the school cricket team.',res:'93.6% in Class 12, Computer Science. Photo: my Medal of Distinction medals from the SOF International Mathematics Olympiad and National Science Olympiad, 2019-20.',n:11,me:10}
 ];
 var ag=$('#agrid'),modal=$('#modal'),mbox=$('#mbox');
