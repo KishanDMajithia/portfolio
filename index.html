@@ -141,6 +141,24 @@ section.pad{padding:120px 0}
 .ladder .bar i{position:absolute;inset:0;width:0;background:var(--sig);opacity:.55;transition:width 1.1s cubic-bezier(.2,.7,.2,1),opacity .3s}
 .ladder button:hover .bar i,.ladder button.on .bar i{opacity:1}
 .ladder .rk{font-family:var(--mono);font-size:12px;color:var(--mute);width:56px}
+.hb{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 52px;gap:12px;align-items:center;margin:9px 0}
+.hb .hl{font-size:13.5px;color:#cdc9bf;line-height:1.3}
+.hb .ht{height:14px;background:var(--ink3);border-radius:3px;overflow:hidden}
+.hb .ht i{display:block;height:100%;width:0;border-radius:3px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.hb b{font-family:var(--mono);font-size:12.5px;font-weight:500;color:var(--text);text-align:right}
+.take{margin-top:12px;padding:12px 14px;border-left:2px solid var(--accent);color:var(--text);font-size:15px;background:rgba(233,180,76,.06)}
+.proj.ofp{position:relative;isolation:isolate;border-top-color:transparent}
+.proj.ofp:before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);z-index:-1;background:linear-gradient(90deg,rgba(11,13,17,.93) 0%,rgba(11,13,17,.82) 50%,rgba(11,13,17,.9) 100%),url(img/shop-phone.jpg) center 30%/cover}
+.proj.ofp .viz{background:rgba(17,21,27,.72);backdrop-filter:blur(3px)}
+.ofbg{border-radius:8px;border:1px solid var(--line);background:rgba(11,13,17,.35)}
+.ofin{padding:18px}
+.ofg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ofg div{border:1px solid var(--line);border-radius:8px;padding:12px;background:rgba(20,24,30,.7)}
+.ofg div.on{border-color:var(--sig)}
+.ofg small{display:block;font-size:12.5px;color:var(--mute);line-height:1.3}
+.ofg b{display:block;font-family:var(--serif);font-size:32px;font-weight:500;color:var(--text);line-height:1.15;margin-top:4px}
+.ofg .on b{color:var(--sig)}
+.ofg span{font-size:12.5px;color:#cdc9bf}
 .tier{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:8px;min-height:92px;color:#cdc9bf;font-size:15px;animation:fadein .4s}
 .tier b{color:var(--text)}
 .grid60{display:grid;grid-template-columns:repeat(12,1fr);gap:7px;margin:16px 0 12px}
@@ -359,6 +377,9 @@ body{overflow-x:clip}
 .whyk div span{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:6px}
 .whyk div p{display:flex;flex-wrap:wrap;gap:6px}
 .whyk div p i{font-style:normal;font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:#d3cfc5}
+.why{grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
+.why .col .btnrow{margin-top:auto}
+@media(max-width:900px){.why{grid-template-columns:1fr!important}}
 .whyfit{margin-top:26px;border:1px solid var(--accent);border-radius:12px;padding:22px 26px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .whyfit p{max-width:760px;color:#e4e0d6}
 @media(max-width:900px){.why{grid-template-columns:1fr}}
@@ -391,7 +412,7 @@ body{overflow-x:clip}
     <ul class="hlrow">
       <li><b>Student researcher</b><span>University at Buffalo and TKM College of Engineering collaboration</span></li>
       <li><b>International team member</b><span>IEEE YESIST12 2023, WePower Track committee</span></li>
-      <li><b>Co-author, paper at CSITSS 2026</b><span>Neuromorphic neuron circuits, international conference</span></li>
+      <li><b>Presented a paper at CSITSS 2026</b><span>Neuromorphic neuron circuits, international conference</span></li>
     </ul>
     <div class="row">
       <a class="btn" href="#why">Why hire me</a>
@@ -412,7 +433,7 @@ body{overflow-x:clip}
         <div class="steps" id="steps">
           <div class="step on"><span class="label yr">Electronics · 2022 to 2026</span><h3>B.Tech Honours, CGPA 8.72</h3><p>Electronics and Communication at TKM College of Engineering, with a minor in Computer Science. Before that, 93.6% in Class 12 and a state-level Maths Olympiad gold. I learned to cut noise and find what is real.</p></div>
           <div class="step"><span class="label yr">Leading people</span><h3>IEEE: committee member, then Chair</h3><p>I joined the organising team of IEEE YESIST12 2023 WePower Track, an international innovation competition. Later I was appointed as the SPS Chair of IEEE TKMCE SB, where I led 50+ members, and served on the core team of SIGNAL 4.0 (300+ attendees, 20% up on the year before).</p></div>
-          <div class="step"><span class="label yr">Research</span><h3>A paper on brain-like circuits</h3><p>I designed voltage-mode and current-mode neuron circuits that fire like a brain cell and simulated them in LTspice and Cadence Virtuoso. My paper was presented at CSITSS 2026, an international conference at RV College of Engineering, Bengaluru. I also worked as a student researcher in the University at Buffalo and TKM collaboration.</p></div>
+          <div class="step"><span class="label yr">Research</span><h3>A paper on brain-like circuits</h3><p>I designed voltage-mode and current-mode neuron circuits that fire like a brain cell and simulated them in LTspice and Cadence Virtuoso. I presented my paper at CSITSS 2026, an international conference at RV College of Engineering, Bengaluru. I also worked as a student researcher in the University at Buffalo and TKM collaboration.</p></div>
           <div class="step"><span class="label yr">Code and ML</span><h3>Added Python and machine learning</h3><p>In my ML internship I compared 7 models on crop yield data. Random forest, a popular choice for prediction, scored 78.89%. XGBoost scored 78.90%. It was a small gap, but it showed me that no model is best everywhere. How well a model works depends on the data it is given. That is where I learned to test a model before trusting it.</p></div>
           <div class="step"><span class="label yr">Self-driven</span><h3>Taught myself the analyst toolkit</h3><p>SQL, Power BI, Python, Excel, Streamlit. Three projects and a growing set of certificates (Deloitte, SAP, NPTEL, Forage).</p></div>
           <div class="step"><span class="label yr">Aug 2026 · today</span><h3>First role: SAP Intern on CIDCO's migration</h3><p>I turn what the business team says into clear documents, and automate the slow parts. Same habit as before: find the pattern, explain it plainly.</p></div>
@@ -508,17 +529,17 @@ body{overflow-x:clip}
     <div class="col">
       <h3>What I bring to your company</h3>
       <ul>
-        <li><b>I start from the business question.</b> Then I find the data that answers it.</li>
-        <li><b>I check my own numbers.</b> My engineering training taught me to trust a result only after I test it.</li>
-        <li><b>I work well with business and technical teams.</b> At CIDCO I turn what the business team says into clear documents.</li>
-        <li><b>I remove repeat work.</b> I built a workflow that spots errors and corrects them, which saved time.</li>
+        <li><b>I start from the business question,</b> then find the data that answers it.</li>
+        <li><b>I check my own numbers</b> before anyone else sees them.</li>
+        <li><b>I work with business and tech teams.</b> At CIDCO I turn what the business says into clear documents.</li>
+        <li><b>I remove repeat work</b> with workflows that spot and fix errors.</li>
       </ul>
       <h3 class="sub2">How I prove myself</h3>
       <ul>
-        <li><b>Three real analytics projects</b> on hospital revenue, shopper offers and store performance, each starting from a business question.</li>
-        <li><b>Live work now:</b> SAP Intern on CIDCO's ECC to S/4HANA migration.</li>
-        <li><b>Research:</b> co-author of a paper at an international conference, CSITSS 2026.</li>
-        <li><b>Led a team:</b> Chair of an IEEE chapter with 50+ members. SIGNAL 4.0 drew 300+ people, 20% more than the year before.</li>
+        <li><b>Three analytics projects,</b> each starting from a business question.</li>
+        <li><b>Live work:</b> SAP Intern on CIDCO's S/4HANA migration.</li>
+        <li><b>Research:</b> presented a paper at CSITSS 2026.</li>
+        <li><b>Leadership:</b> Chair of an IEEE chapter with 50+ members.</li>
       </ul>
     </div>
     <div class="col">
@@ -526,7 +547,8 @@ body{overflow-x:clip}
       <div class="whyk">
         <div><span>Analysis</span><p><i>SQL</i><i>Python</i><i>Pandas</i><i>Excel</i></p></div>
         <div><span>Dashboards and reports</span><p><i>Power BI</i><i>Tableau</i><i>Streamlit</i><i>Plotly</i></p></div>
-        <div><span>Machine learning</span><p><i>Model comparison</i><i>Python</i></p></div>
+        <div><span>Data quality</span><p><i>Data cleaning</i><i>Data validation</i></p></div>
+        <div><span>Machine learning</span><p><i>Model comparison</i><i>Logistic regression</i></p></div>
         <div><span>Business and SAP</span><p><i>Business requirements</i><i>Process documents</i><i>SAP S/4HANA migration</i></p></div>
         <div><span>Automation</span><p><i>Error-checking workflows</i><i>Apps Script</i></p></div>
       </div>
@@ -538,6 +560,7 @@ body{overflow-x:clip}
         <div><dt>Start</dt><dd>Immediate joiner.</dd></div>
         <div><dt>Where</dt><dd>Any city in India. Ready to relocate.</dd></div>
         <div><dt>Work type</dt><dd>Full time. Office, hybrid or remote.</dd></div>
+        <div><dt>Education</dt><dd>B.Tech (Honours), ECE. CGPA 8.72.</dd></div>
       </dl>
       <div class="btnrow">
         <a class="btn" href="mailto:kishan13majithia@gmail.com?subject=Hello%20Kishan">Email me</a>
@@ -708,40 +731,40 @@ lb.addEventListener('click',function(){lb.classList.remove('on')});
 /* ---------- projects ---------- */
 var P=[
  {no:'01',title:'Where is the hospital\'s revenue <em>not real?</em>',tools:['Python','MySQL','SQL','Streamlit','Plotly'],
-  q:'Does the revenue a hospital reports match the care it actually delivered?',
+  q:'A hospital\'s billing table adds up to over Rs 5.5 lakh. How much of it comes from visits that really happened?',
   tabs:{
-   'Results':{p:['Only 23.0% of appointments were completed. Yet 154 of 200 encounters (77%) had treatments and bills attached to appointments that were Scheduled, Cancelled or No-show.','Of Rs 5,51,249.85 in raw billing, Rs 1,24,100.46 held up as valid. The other Rs 4,27,149.39 did not.','No broken links, no patient, cost or date mismatches. The risk was hidden in appointment status, not in the data structure.']},
-   'How I did it':{l:['Loaded five linked tables (patients, doctors, appointments, treatments, billing) into MySQL with keys, typed dates and controlled status fields.','Wrote SQL analyses using joins and aggregate functions.','Defined one rule: an encounter is valid only with a completed appointment, a treatment and a bill whose patient, date and amounts match.','Built a Python audit pipeline and a three-page Streamlit dashboard with 20+ KPIs and filters by date, branch, specialisation and doctor.']},
-   'What is unique':{p:['Most dashboards simply add up the billing table. This one shows raw and valid numbers side by side, so the gap is the story.','It also keeps a record-level exception queue, so someone can open each failed case and fix it, and a written KPI dictionary so every number has one definition.']},
-   'Industry impact':{p:['Any business that bills for a service can over-report revenue when bills are not tied to a finished service: hospitals, clinics, telecom, logistics, field services.','Catching this before a board or audit pack saves rework, protects trust in the numbers and points operations at the real leak: no-shows and cancellations.']},
-   'For your team':{l:['Validity rules and data checks before a dashboard goes live.','Reconciling two systems that should agree, and explaining the gap in plain words.','Dashboards that non-technical people can filter on their own.','Clear KPI definitions, written down once.']}
+   'Results':{p:['Only 46 of 200 appointments (23.0%) were completed. 26.0% were no-shows and 25.5% were cancelled.','Of Rs 5,51,249.85 in raw billing, only Rs 1,24,100.46 (about 22.5%) belonged to a completed visit. The other Rs 4,27,149.39 sat on visits that never happened.','The data itself was not broken: no missing links, and no patient, cost or date mismatches. The problem was meaning. 154 treatments and bills were tied to appointments marked Scheduled, Cancelled or No-show.']},
+   'How I did it':{l:['Took five linked files (patients, doctors, appointments, treatments and billing) covering 12 months.','Checked them in Python first: missing links, patient, cost and date mismatches, and appointment status.','Loaded the data into a holding area in MySQL exactly as it came, tested it, and only then built clean tables with keys, real dates and fixed status values.','Wrote one rule for a valid visit: a completed appointment, a treatment and a bill, all with the same patient, date and amounts.','Wrote SQL analyses using joins and aggregate functions to answer the business questions.','Built a live three-page Streamlit dashboard (Operations, Revenue, Data quality) with filters for date, branch, specialisation and doctor.']},
+   'What is unique':{p:['Most dashboards just add up the billing table. This one shows the raw total and the valid total side by side, so the gap is easy to see.','It checks the data before it reports. Every run makes a list of each record that failed, so someone can open it and fix it.','The database itself stops bad data: a bill cannot exist unless it points to a real treatment, appointment and patient.','It is honest about its limits. The data is made-up Kaggle data, and "Paid" is only a stand-in for money actually collected.']},
+   'Industry impact':{p:['Leaders see revenue from care that was actually given, not from bookings.','High no-show and cancellation rates point to better reminders and scheduling, not to billing fixes.','The same check fits any business that bills for a service: clinics, telecom, logistics, field services. It can run every month and catch problems early.']},
+   'For your team':{l:['Checking data before a dashboard goes live.','Matching two systems that should agree, and explaining the gap in plain words.','Dashboards that non-technical people can filter on their own.','Clear rules for each number, written down once.']}
   },
   links:[['Open the live dashboard','https://hospital-operations-analytics-jbvgzdzk4kkw4sfzkl9pc3.streamlit.app/'],['Code on GitHub','https://github.com/KishanDMajithia/hospital-operations-analytics']],
   viz:'hospital'},
- {no:'02',title:'Which offers actually bring shoppers <em>back?</em>',tools:['MySQL','SQL','Python'],
-  q:'Which offers, and which customers, are worth the next campaign?',
+ {no:'02',title:'Which coupon offers actually <em>get used?</em>',tools:['MySQL','SQL','Power BI','Python'],
+  q:'Only about 1 in 100 coupons was used. Which offers work, for whom, and who should get the next one?',
   tabs:{
-   'Results':{p:['A clear order of which offers and customer groups to push first, down to coupon and category level.','Instead of one long list of redemptions, the business gets a ranked shortlist for the next campaign.']},
-   'How I did it':{l:['Cleaned and modelled tens of thousands of offer records in MySQL.','Used SQL and Python to rank offers by how likely they are to be redeemed.','Summarised the results into campaign-level and customer-level views a marketing team can read.']},
-   'What is unique':{p:['Most offer reports count what was redeemed. This one ranks offers by how likely they are to work, so the next campaign starts with the best bets.','Every ranking can be traced back to coupon and category, so a marketing team can act on it.']},
-   'Industry impact':{p:['Retail and consumer brands spend heavily on coupons and discounts. Knowing which ones really bring buyers back saves budget and lifts return on each campaign.','The same method fits banks, telecom and food delivery: any place where offers are given and redemption is tracked.']},
-   'For your team':{l:['Campaign and promotion analytics in SQL and Python.','Ranking and prioritising, so teams know where to spend first.','Clear campaign and customer summaries that a marketing team can read.']}
+   'Results':{p:['Of 78,369 offers sent, only 729 were used. That is 0.93%, about 1 in 100.','Offers linked to what a customer already buys work far better. Customers who had not bought anything from the coupon\'s categories used it only 0.14% of the time.','Recent buyers respond more: 1.06% for people who bought in the last 7 days, and the rate falls as the gap grows. Type X campaigns were used about 2.5 times more than type Y (1.10% vs 0.45%).','A simple model sorted the offers by score. The top 10% was used 5.76% of the time, 4.6 times the average, and held 46% of all the used offers.']},
+   'How I did it':{l:['Loaded seven files (campaigns, customers, purchases, coupons, items and offers) into MySQL and joined them by their IDs.','Ran five checks on dates, row counts and the result column before trusting any number. All five passed.','Kept customers with missing profile details and marked them, instead of deleting them.','Built simple facts about each customer before each campaign: how recently they bought, how much they spent, and whether they bought the coupon\'s categories in the last 180 days.','Built a five-page Power BI dashboard. Each chart has a plain title and a one-line takeaway.','Trained a simple model in Python on earlier campaigns and tested it on the latest ones.']},
+   'What is unique':{p:['I used only purchases from before each campaign started. Using later data is like seeing the exam paper a day early. A check found zero such slips.','The model is tested on later campaigns, the way it would be used in real life, not on a random mix.','When only 1 in 100 offers is used, a model that always says "no" is 99% right and still useless. So I measured how many real users land in the top scores.','I wrote down what the numbers cannot prove. The test had only 371 users, and these are patterns, not proof that the offers caused the purchases.']},
+   'Industry impact':{p:['Every coupon costs money: the discount, the printing, the message. Sending fewer coupons to people who will never use them cuts that waste.','An offer that matches what you already buy feels useful, not like spam. Retailers, banks, card companies and food delivery apps all face this.','The ranked list tells a team who to try first. The next real step is a small test where some customers get the offer and some do not, to see if it truly brings extra sales.']},
+   'For your team':{l:['Cleaning and joining messy tables in SQL before any analysis.','Dashboards with plain titles that a marketing team can read.','Simple models that I can explain, checked the right way when the outcome is rare.','Findings that say clearly what the data can and cannot prove.']}
   },
-  links:[['More on my GitHub','https://github.com/KishanDMajithia']],viz:'offers'},
+  links:[['Code on GitHub','https://github.com/KishanDMajithia/offer-intelligence-engine']],viz:'offers'},
  {no:'03',title:'Why does a store <em>lose its shoppers?</em>',tools:['Python','Pandas','Plotly','Excel','Google Cloud Run','Apps Script'],
-  q:'Across 60 stores, where does the shopper journey leak, and what should each outlet do next?',
+  q:'Two stores can have the same low sales for very different reasons. Which reason is it, and what should each store do next?',
   tabs:{
-   'Results':{p:['Every store got one of four actions: Scale, Protect, Fix or Deprioritize, each backed by the numbers that triggered it.','A weekly performance email now reaches stakeholders on its own, with what needs action, where to sell more, and the evidence.']},
-   'How I did it':{l:['Broke the shopper funnel into walk-ins, relevant shoppers, interactions, samples and buyers, so a weak store shows exactly where it leaks.','Compared each outlet with similar peers instead of the overall average.','Checked stock availability, so a low-sales store is not blamed on its promoter when the shelf was empty.','Automated the weekly KPI email on Google Cloud Run with Apps Script.']},
-   'What is unique':{p:['A normal report says what happened. This one says why, and what to do next: metric, diagnosis, priority, action.','It treats patterns as signals, not proof, and says so. No cause is claimed where the data cannot support it.']},
-   'Industry impact':{p:['FMCG, retail and any field-force business can stop treating every weak store the same. Effort goes to stores that can scale and to fixes that are real.','Automated reporting frees analysts from rebuilding the same weekly report by hand.']},
-   'For your team':{l:['Funnel and root-cause analysis in Python.','Exception-based reports, so leaders see only what needs them.','Automating recurring reports end to end.','Turning a metric into a clear next step for the field.']}
+   'Results':{p:['Low sales turned out to be four different problems that look the same in a normal report: the wrong shoppers walk in, the promoter talks to too few of them, people do not try the sample, or people try but do not buy.','Each of the 60 stores got one of four actions: Scale, Protect, Fix or Deprioritize, with the numbers that led to it.','A weekly email now builds itself, with sections like "What needs action?" and "Where can we sell more?". In a sample week, conversion was 53.9% and stock availability was 100%.']},
+   'How I did it':{l:['Chose the numbers to track: relevant shoppers, interactions, samples, buyers, conversion, sales per promoter per day, and stock availability.','Checked the daily files first: different date formats, duplicate or missing files, and missing columns.','Built a shopper funnel: walk-ins, relevant shoppers, interactions, samples, buyers. It shows exactly where shoppers are lost.','Compared each store with similar stores, not with the average of all stores.','Added stock checks, so a promoter is not blamed when the shelf was empty.','Built the weekly HTML email in Python and set it to run on a schedule.']},
+   'What is unique':{p:['A normal report says what happened. This one says why, and what to do next.','The comparison is fair. You would not judge a tail-ender against an opening batter, so each store is judged against similar stores.','Stock is part of the story. A star salesperson cannot sell from an empty shelf.','The email points at the few stores that need attention, instead of giving every store the same space. It calls its findings signals, not proof.']},
+   'Industry impact':{p:['It saves time: the weekly report builds itself, instead of someone rebuilding a sheet every week.','Field teams get a short list of stores and what to do in each one.','Promoters in hard stores get fairer reviews, and the business sees where stock runs out most. This fits FMCG, retail and any business with a field team.']},
+   'For your team':{l:['Finding the reason behind a weak number, step by step, in Python.','Reports that show only what needs action.','Automating a recurring report from start to end.','Turning a number into a clear next step for the field.']}
   },
   links:[['Code on GitHub','https://github.com/KishanDMajithia/traya-retail-intelligence']],viz:'traya'}
 ];
 var host=$('#projects');
 P.forEach(function(p,pi){
-  var el=document.createElement('article');el.className='proj reveal';
+  var el=document.createElement('article');el.className='proj reveal'+(p.viz==='offers'?' ofp':'');
   var names=Object.keys(p.tabs);
   el.innerHTML='<div><div class="no">'+p.no+'</div><h3>'+p.title+'</h3><div class="tools">'+p.tools.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div><p class="q">'+p.q+'</p><div class="tabs" role="tablist">'+names.map(function(n,i){return '<button class="tab'+(i?'':' on')+'" role="tab">'+n+'</button>'}).join('')+'</div><div class="tabbody"></div><div class="links2">'+p.links.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+' →</a>'}).join('')+'</div></div><div class="viz" id="viz'+pi+'"></div>';
   host.appendChild(el);watch(el);
@@ -761,7 +784,7 @@ function hospitalViz(v,art){
    '<p class="hint" id="hnote">Raw billed value, as the billing table reports it.</p>'+
    '<h4 style="margin-top:26px">The dashboard</h4><div class="seg" id="sseg"><button class="on" data-i="0">Operations</button><button data-i="1">Revenue</button><button data-i="2">Data quality</button></div>'+
    '<img class="shot" id="hshot" src="img/operations-dashboard.jpg" alt="Hospital operations dashboard">'+
-   '<p class="hint">Click the screenshot to enlarge.</p>';
+   '<p class="hint">Click the screenshot to enlarge. Made-up hospital data from Kaggle, no real patients.</p>';
   var bars=$$('#hbars div',v),note=$('#hnote',v),hmax=150;
   function setBars(k){
     var vals={raw:1,valid:124100.46/551249.85};
@@ -777,25 +800,27 @@ function hospitalViz(v,art){
 }
 
 function offersViz(v){
-  var T=[['Tier 1','Most likely to be redeemed','Push first. These offers and customer groups are the best bets for the next campaign. Spend and visibility go here.',92],
-         ['Tier 2','Strong','Support them. Good redemption odds, worth including in the plan with lighter spend.',74],
-         ['Tier 3','Middle','Test and tune. A change in category, timing or audience could move them up.',58],
-         ['Tier 4','Weak','Cut back. Low odds of redemption, keep only where there is a clear reason.',41],
-         ['Tier 5','Least likely','Stop or rethink. These offers cost budget and rarely bring a shopper back.',26]];
-  v.innerHTML='<div class="banner"><img src="img/shop-phone.jpg" alt="A shopkeeper smiling at his phone inside a busy shop"><span>Offers get redeemed at a till, on a phone. Real shoppers sit behind every row.</span></div><div class="ladder" id="lad">'+T.map(function(t,i){return '<button data-i="'+i+'" class="'+(i?'':'on')+'"><span class="rk">'+t[0]+'</span><span class="bar"><i data-w="'+t[3]+'"></i></span></button>'}).join('')+'</div><div class="tier" id="tierbox"></div><p class="hint">Illustration of the ranking idea. The shape is not real campaign data.</p>';
-  var box=$('#tierbox',v);
-  function show(i){box.innerHTML='<b>'+T[i][0]+' · '+T[i][1]+'</b><br>'+T[i][2];$$('#lad button',v).forEach(function(b,k){b.classList.toggle('on',k===i)})}
-  $$('#lad button',v).forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)});b.addEventListener('mouseenter',function(){show(+b.dataset.i)})});
-  show(0);
-  v.closest('.proj')._fire=function(){$$('#lad i',v).forEach(function(i,k){setTimeout(function(){i.style.width=i.dataset.w+'%'},200+k*120)})};
+  var A=[['Did not buy from the coupon\'s categories',0.14,'var(--bad)'],['Type Y campaigns',0.45,'var(--sig)'],['All offers (average)',0.93,'#5b6573'],['Bought in the last 7 days',1.06,'var(--sig)'],['Type X campaigns',1.10,'var(--sig)']];
+  var imgs=[['img/offer-overview.jpg','Offer dashboard overview page: offers sent, offers used and use rate by campaign'],['img/offer-targeting.jpg','Offer dashboard targeting page: use rate by model score group']];
+  function rows(R,max){return R.map(function(r){return '<div class="hb"><span class="hl">'+r[0]+'</span><span class="ht"><i data-w="'+Math.max(2,r[1]/max*100)+'" style="background:'+r[2]+'"></i></span><b>'+r[1].toFixed(2)+'%</b></div>'}).join('')}
+  v.innerHTML='<div class="ofbg" role="img" aria-label="A shopkeeper smiling at his phone inside a busy shop"><div class="ofin">'+
+   '<h4>What makes an offer get used</h4><p class="hint" style="margin:0 0 6px">Share of offers used, by group.</p>'+rows(A,1.2)+
+   '<p class="take">Send offers to people who already buy that kind of product, and bought recently.</p>'+
+   '<h4 style="margin-top:20px">What targeting changes</h4><div class="ofg"><div><small>Send to everyone</small><b>1.25%</b><span>offers used</span></div><div class="on"><small>Send to top 10% by score</small><b>5.76%</b><span>4.6 times more</span></div></div>'+
+   '</div></div>'+
+   '<h4 style="margin-top:22px">The dashboard</h4><div class="seg" id="oseg"><button class="on" data-i="0">Overview</button><button data-i="1">Targeting</button></div>'+
+   '<img class="shot" id="oshot" src="'+imgs[0][0]+'" alt="'+imgs[0][1]+'">'+
+   '<p class="hint">Click the screenshot to enlarge. Fictional retail case built from a public dataset, not a real company\'s data.</p>';
+  var shot=$('#oshot',v);zoomable(shot);
+  $$('#oseg button',v).forEach(function(b){b.addEventListener('click',function(){$$('#oseg button',v).forEach(function(x){x.classList.toggle('on',x===b)});var im=imgs[+b.dataset.i];shot.src=im[0];shot.alt=im[1]})});
+  v.closest('.proj')._fire=function(){$$('.ht i',v).forEach(function(i,k){setTimeout(function(){i.style.width=i.dataset.w+'%'},200+k*120)})};
 }
-
 function trayaViz(v){
   var imgs=[['img/outlet-opportunity-matrix.png','Outlet opportunity matrix','Opportunity matrix'],['img/conversion-funnel.png','Conversion funnel','Funnel'],['img/weekly-performance-flash.png','Weekly performance flash email','Weekly email']];
   var C=[['Scale','var(--sig)','Doing well and can grow, so add more effort.','a store with good sales and good stock, so give it more promoters.'],['Protect','#7C9CFF','Doing well now, so keep what works and do not disturb it.','a store with steady sales and a settled team, so leave its routine as it is.'],['Fix','var(--accent)','A good chance, but something is holding it back, so close the gap.','a busy store that keeps running out of stock, so fix the stock first.'],['Deprioritize','var(--bad)','Weak, and unlikely to improve soon, so do not spend scarce effort here.','a store in a quiet spot where few shoppers walk in, so spend your time on other stores first.']];
   var layout=[0,0,1,0,2,1,0,3,1,0,1,2, 0,1,0,3,0,2,1,0,0,1,3,0, 2,0,1,1,0,3,0,0,1,2,0,3, 0,1,2,0,1,2,0,0,1,0,2,0, 3,1,0,0,2,1,0,1,0,2,1,0];
   v.innerHTML='<div class="banner"><img src="img/store-owner.jpg" alt="A store owner sitting in his shop among shelves of goods"><span>Every store has a person behind the numbers.</span></div><h4>What I built · click to enlarge</h4><div class="seg" id="tseg">'+imgs.map(function(m,i){return '<button class="'+(i?'':'on')+'" data-i="'+i+'">'+m[2]+'</button>'}).join('')+'</div><img class="shot" id="tshot" src="'+imgs[0][0]+'" alt="'+imgs[0][1]+'">'+
-   '<h4 style="margin-top:26px">60 stores, four actions</h4><div class="grid60" id="g60"></div><div class="legend" id="leg">'+C.map(function(c,i){return '<button data-i="'+i+'"><b style="background:'+c[1]+'"></b>'+c[0]+'</button>'}).join('')+'</div><div class="tier" id="ctext">Showing all 60 stores. Click a store dot or an action to see what it means. Click it again to see everything.</div><p class="hint">Sample layout on synthetic data. Not real store results.</p>';
+   '<h4 style="margin-top:26px">60 stores, four actions</h4><div class="grid60" id="g60"></div><div class="legend" id="leg">'+C.map(function(c,i){return '<button data-i="'+i+'"><b style="background:'+c[1]+'"></b>'+c[0]+'</button>'}).join('')+'</div><div class="tier" id="ctext">Showing all 60 stores. Click a store dot or an action to see what it means. Click it again to see everything.</div><p class="hint">Sample layout on synthetic data with masked store IDs. A portfolio case, not an official Traya system.</p>';
   var shot=$('#tshot',v);zoomable(shot);
   $$('#tseg button',v).forEach(function(b){b.addEventListener('click',function(){$$('#tseg button',v).forEach(function(x){x.classList.toggle('on',x===b)});var m=imgs[+b.dataset.i];shot.src=m[0];shot.alt=m[1]})});
   var g=$('#g60',v),ct=$('#ctext',v);
@@ -895,7 +920,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closePop();
 var A=[
  {c:'acad',img:'img/btech-degree.jpg',port:1,y:'2022 to 2026',t:'B.Tech Honours · CGPA 8.72',s:'Electronics and Communication, TKM College of Engineering.',role:'Student, with a minor in Computer Science.',team:'Batch of Electronics and Communication students.',did:'Studied signals, circuits and MATLAB, then added a computer science and machine learning minor. This is where I moved from electronics to data.',res:'CGPA 8.72 with Honours. The image is my degree certificate from APJ Abdul Kalam Technological University: B.Tech (Honours) in Electronics and Communication, with a minor in Computer Science and Engineering (register number hidden).',n:60,me:12},
  {c:'res',img:'img/buffalo-tkm-collab.jpg',y:'University at Buffalo × TKM',t:'Student researcher · University at Buffalo and TKM collaboration',s:'A research collaboration between the University at Buffalo and TKM College of Engineering.',role:'Student researcher.',team:'Researchers from the University at Buffalo and TKM College of Engineering.',did:'Worked as a student researcher on a project run as a collaboration between the University at Buffalo and TKM College of Engineering, alongside my B.Tech.',res:'Research exposure with an international university.',n:6,me:0},
- {c:'res',img:'img/csitss-certificate.jpg',y:'CSITSS 2026',t:'Co-author · paper presented at CSITSS 2026, an international conference',s:'Voltage-Mode CMOS Leaky Integrate-and-Fire Neuron Circuits for Neuromorphic Systems. Presented by my guide on our behalf.',role:'Co-author. The paper comes from my B.Tech major project.',team:'Me and my project guide, Dr. Vishnu D, who presented it.',note:'I was on my internship at the time and could not attend in person, so my project guide, Dr. Vishnu D, presented the paper on our behalf. The conference issues its certificate to the presenting author, so it carries his name, and I am listed as co-author.',did:'Designed an op-amp based leaky integrator with a comparator that fires short, fixed-width spikes like a brain cell, and simulated it in LTspice. It showed good stability, repeatability and noise tolerance, and pointed out power and supply-voltage limits for large systems.',res:'Presented at the 10th International Conference on Computational Systems and Information Technology for Sustainable Solutions (CSITSS 2026), RV College of Engineering, Bengaluru.',n:2,me:0},
+ {c:'res',img:'img/csitss-certificate.jpg',y:'CSITSS 2026',t:'Presented a paper at CSITSS 2026, an international conference',s:'Voltage-Mode CMOS Leaky Integrate-and-Fire Neuron Circuits for Neuromorphic Systems.',role:'Presenter. The paper comes from my B.Tech major project.',team:'Me and my project guide, Dr. Vishnu D of TKM College of Engineering, as co-author.',did:'Designed an op-amp based leaky integrator with a comparator that fires short, fixed-width spikes like a brain cell, and simulated it in LTspice. It showed good stability, repeatability and noise tolerance, and pointed out power and supply-voltage limits for large systems.',res:'Presented at the 10th International Conference on Computational Systems and Information Technology for Sustainable Solutions (CSITSS 2026), RV College of Engineering, Bengaluru.',n:2,me:0},
  {c:'lead',img:'img/sps-tkmce.jpg',y:'IEEE SPS',t:'Chair, Signal Processing Society chapter',s:'Appointed. Led 50+ members for a year.',role:'Chairperson, IEEE SPS Student Branch chapter, TKMCE.',team:'50+ members, with a small team running each event.',did:'Planned the year of talks and workshops, split work across the team and managed a Rs 4 lakh budget. Ran the Voltcraft Workshop during Aurora, the flagship event of IEEE SB TKMCE.',res:'A full year of events, with SIGNAL 4.0 as the high point.',n:50,me:0},
  {c:'lead',img:'img/signal-40-team.jpg',y:'SIGNAL 4.0',t:'Core team, SIGNAL 4.0',s:'Flagship event of the IEEE SPS Kerala Chapter, hosted at our college.',role:'Core team member and SPS chapter chair.',team:'The college team hosting the event with the IEEE SPS Kerala Section.',did:'Helped plan and run the event, and ran the STM32 hands-on workshop.',res:'300+ attendees, 20% more than the year before.',n:30,me:4},
  {c:'lead',img:'img/yesist-team.jpg',y:'IEEE YESIST12 2023',t:'International team · WePower Track Committee',s:'International innovation and entrepreneurship competition.',role:'Committee member, WePower Track.',team:'The WePower Track organising committee.',did:'Worked on the track that promotes women engineers and practitioners in energy and power, within IEEE YESIST12 2023, an international competition for solving real-world problems with sustainable ideas.',res:'Part of the team that shaped the WePower Track.',n:20,me:6},
